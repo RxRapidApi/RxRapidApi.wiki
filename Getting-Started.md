@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Create an application on Rapid API
 
 Jump over to [RapidApi](https://www.rapidapi.com/) and create a project - you will need the project name and the API key to define your first interface.
