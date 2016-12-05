@@ -17,3 +17,7 @@ public interface SpotifyApi {
 
 }
 ```
+
+## Notes
+
+The ```build()``` method will throw an **IllegalArgumentException** if a required annotation is missing.  So if you specify an ```@Named``` annotation, be sure to give it a value.
