@@ -10,4 +10,4 @@
 - [[@ApiPakcage|@ApiPackage-Annotation]]
 - [[@Named|@Named-Annotation]]
 - [[@UrlEncoded|@UrlEncoded-Annotation]]
-- [[```Single<>``` and ```Observable<>```]]
+- [[Single<> and Observable<>]]
