@@ -1,5 +1,5 @@
 # Summary
-As a user of a pure Java application, I want to view the top 5 news items from Hacker News.
+As a user of a pure Java application, I want to view the top 5 new stories from Hacker News.
 
 # User story
 
