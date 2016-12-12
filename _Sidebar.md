@@ -15,4 +15,4 @@
 
 # Examples
 - [[Pure Java - HackerNews]]
-- [[DefaultParameters - Zillow API]] (in 0.6+)
+- [[DefaultParameters - Zillow API|DefaultParameters-in-Zillow-API]] (in 0.6+)
