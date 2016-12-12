@@ -10,6 +10,7 @@ The builder can also be used to configure other aspects of the API interface.  L
 SpotifyApi serviceApi = new RxRapidApiBuilder().endpoint(SpotifyApi.class).build();
 ```
 
+## Application
 The application and API package are configurable through the builder and values passed to the builder take precedence over whatever may (or may not) be on the interface.  This means you can actually define a much more streamlined interface, dropping the ```@Application``` annotation for instance:
 ```java
 public interface SpotifyApi {
@@ -33,6 +34,7 @@ SpotifyApi serviceApi = new RxRapidApiBuilder()
 
 This makes the service interface suitable for sharing among teams as it strips the personal details out and moves them to the final point of actual usage.
 
+## Api Package
 Its also possible to drop the ```@ApiPackage``` annotation:
 
 ```java
