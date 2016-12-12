@@ -8,6 +8,7 @@
 - [[Builder]]
   - [[Application|Builder#appliaction]]
   - [[ApiPackage|Builder#api-package]]
+  - [[Default Parameters|Builder#default-parameters]] (in 0.6+)
 - [[@Application|@Application-Annotation]]
 - [[@ApiPakcage|@ApiPackage-Annotation]]
 - [[@Named|@Named-Annotation]]
