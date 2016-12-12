@@ -82,3 +82,40 @@ SpotifyApi serviceApi = new RxRapidApiBuilder()
     .apiPackage("SpotifyPublicAPI")
     .endpoint(SpotifyApi.class).build();
 ```
+
+## Default Parameters
+
+Default parameter values can either be provided as a map or value-by-value.  For example
+```java
+SomeApi serviceApi = new RxRapidApiBuilder()
+    .application("<project name>", "<api key>")
+    .defaultValues(new HashMap<String, String>() {{
+        put("key1", "value1");
+        put("key2", "value2");
+    }})
+    .endpoint(SomeApi.class)
+    .build();
+```
+or
+```java
+SomeApi serviceApi = new RxRapidApiBuilder()
+    .application("<project name>", "<api key>")
+    .defaultValue("key1", "value2")
+    .defaultValue("key2", "value2")
+    .endpoint(SomeApi.class)
+    .build();
+```
+
+If the values might vary from method to method then the values can be associated with a particular method name:
+```java
+SomeApi serviceApi = new RxRapidApiBuilder()
+    .application("<project name>", "<api key>")
+    .defaultValues("someMethod", new HashMap<String, String>() {{
+        put("key1", "value1");
+        put("key2", "value2");
+    }})
+    .defaultValue("someMethod", "key3", "value3")
+    .endpoint(SomeApi.class)
+    .build();
+```
+*Note:* Values specified for a given method will override ones at the class level.
