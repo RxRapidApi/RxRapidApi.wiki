@@ -13,9 +13,9 @@ SpotifyApi serviceApi = new RxRapidApiBuilder().endpoint(SpotifyApi.class).build
 ## Application
 The application and API package are configurable through the builder and values passed to the builder take precedence over whatever may (or may not) be on the interface.  This means you can actually define a much more streamlined interface, dropping the ```@Application``` annotation for instance:
 ```java
+@ApiPackage("SpotifyPublicAPI")
 public interface SpotifyApi {
 
-    @ApiPackage("SpotifyPublicAPI")
     Observable<Map<String, Object>> searchAlbums(
             @Named("query") String query,
             @Named("market") String market,
