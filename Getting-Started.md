@@ -8,9 +8,9 @@ Calling a service is as easy as defining a Java interface with a few annotations
 
 ```java
 @Application(project = "<your project name>", key = "<your api key>")
+@ApiPackage("SpotifyPublicAPI")
 public interface SpotifyApi {
 
-    @ApiPackage("SpotifyPublicAPI")
     Single<Map<String, Object>> searchAlbums(
             @Named("query") String query,
             @Named("market") String market,
