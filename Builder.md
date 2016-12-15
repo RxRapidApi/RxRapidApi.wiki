@@ -15,14 +15,12 @@ The application and API package are configurable through the builder and values 
 ```java
 @ApiPackage("SpotifyPublicAPI")
 public interface SpotifyApi {
-
     Observable<Map<String, Object>> searchAlbums(
             @Named("query") String query,
             @Named("market") String market,
             @Named("limit") String limit,
             @Named("offset") String offset
     );
-
 }
 ```
 And moving it to code:
@@ -40,14 +38,12 @@ Its also possible to drop the ```@ApiPackage``` annotation:
 ```java
 @Application(project = "<project>", key = "<key>")
 public interface SpotifyApi {
-
     Observable<Map<String, Object>> searchAlbums(
             @Named("query") String query,
             @Named("market") String market,
             @Named("limit") String limit,
             @Named("offset") String offset
     );
-
 }
 ```
 
@@ -63,14 +59,12 @@ or even use a very bare bones definition:
 
 ```java
 public interface SpotifyApi {
-
     Observable<Map<String, Object>> searchAlbums(
             @Named("query") String query,
             @Named("market") String market,
             @Named("limit") String limit,
             @Named("offset") String offset
     );
-
 }
 ```
 
@@ -84,6 +78,38 @@ SpotifyApi serviceApi = new RxRapidApiBuilder()
 ```
 
 ## Default Parameters
+
+Suppose we have a service interface where the same parameter is repeated multiple times.
+```java
+@ApiPackage("ExampleAPI")
+public interface SomeApi {
+    Observable<Map<String, Object>> getSomethingInteresting(
+            @Named("api_key") String key,
+            @Named("count") String count
+    );
+
+    Observable<Map<String, Object>> getSomethingLessInteresting(
+            @Named("api_key") String key,
+            @Named("id") String theId,
+            @Named("count") String count,
+    );
+}
+```
+This can be simplified by applying the ```@DefaultParameters``` annotation
+```java
+@ApiPackage("ExampleAPI")
+@DefaultParameters("api_key")
+public interface SomeApi {
+    Observable<Map<String, Object>> getSomethingInteresting(
+            @Named("count") String count
+    );
+
+    Observable<Map<String, Object>> getSomethingLessInteresting(
+            @Named("id") String theId,
+            @Named("count") String count,
+    );
+}
+```
 
 Default parameter values can either be provided as a map or value-by-value.  For example
 ```java
@@ -110,11 +136,11 @@ If the values might vary from method to method then the values can be associated
 ```java
 SomeApi serviceApi = new RxRapidApiBuilder()
     .application("<project name>", "<api key>")
-    .defaultValues("someMethod", new HashMap<String, String>() {{
+    .defaultValues("getSomethingInteresting", new HashMap<String, String>() {{
         put("key1", "value1");
         put("key2", "value2");
     }})
-    .defaultValue("someMethod", "key3", "value3")
+    .defaultValue("getSomethingInteresting", "key3", "value3")
     .endpoint(SomeApi.class)
     .build();
 ```
