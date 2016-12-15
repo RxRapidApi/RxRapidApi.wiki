@@ -15,7 +15,9 @@
 - [[@UrlEncoded|@UrlEncoded-Annotation]]
 - [[@DefaultParameters|@DefaultParameters-Annotation]]
 - [[Single<> and Observable<>]]
+- [[File Uploads]]
 
 # Examples
 - [[Pure Java - HackerNews]]
 - [[DefaultParameters - Zillow API|DefaultParameters-in-Zillow-API]]
+- [[File Uploads - Slack Api|File-Uploads-in-Slack-Api]]
