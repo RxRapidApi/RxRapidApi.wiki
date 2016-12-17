@@ -7,12 +7,12 @@
 - [[Single<> and Observable<>]]
 - [[File Uploads]]
 
-## RxRapidApiBuilder
+# RxRapidApiBuilder
 - [[Application|Builder#appliaction]]
 - [[ApiPackage|Builder#api-package]]
 - [[Default Parameters|Builder#default-parameters]]
 
-## Annotations
+# Annotations
 - [[@Application|@Application-Annotation]]
 - [[@ApiPakcage|@ApiPackage-Annotation]]
 - [[@Named|@Named-Annotation]]
