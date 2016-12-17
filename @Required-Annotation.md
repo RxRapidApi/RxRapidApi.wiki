@@ -16,7 +16,7 @@ It's obvious to the caller that the *channel* parameter is required and the othe
 If a mistake was made, 
 
 ```java
-slackApi.getChannelHistory(null,null,null,null,null, null)
+slackApi.getChannelHistory(null,null,null,null,null,null)
         .doOnNext(System.out::println)
         .subscribe();
 ```
