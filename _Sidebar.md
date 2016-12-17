@@ -4,8 +4,10 @@
 - [[Getting Started]]
 
 # Configuration
+- [[Single<> and Observable<>]]
+- [[File Uploads]]
 
-## Builder
+## RxRapidApiBuilder
 - [[Application|Builder#appliaction]]
 - [[ApiPackage|Builder#api-package]]
 - [[Default Parameters|Builder#default-parameters]]
@@ -17,12 +19,6 @@
 - [[@UrlEncoded|@UrlEncoded-Annotation]]
 - [[@DefaultParameters|@DefaultParameters-Annotation]]
 - [[@Required|@Required-Annotation]]
-
-## Return types
-- [[Single<> and Observable<>]]
-
-## File Uploads
-- [[File Uploads]]
 
 # Examples
 - [[Pure Java - HackerNews]]
