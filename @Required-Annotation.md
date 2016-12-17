@@ -12,3 +12,13 @@ Observable<Map<String, Object>> getChannelHistory(
 ```
 
 It's obvious to the caller that the *channel* parameter is required and the others are optional.
+
+If a mistake was made, 
+
+```java
+slackApi.getChannelHistory(null,null,null,null,null, null)
+        .doOnNext(System.out::println)
+        .subscribe();
+```
+Then an exception would result: **java.lang.IllegalArgumentException: Calling "getChannelHistory" - required parameter "channel" is null.**
+
