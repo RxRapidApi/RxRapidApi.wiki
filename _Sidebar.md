@@ -7,6 +7,7 @@
 - [[Application|Builder#appliaction]]
 - [[ApiPackage|Builder#api-package]]
 - [[Default Parameters|Builder#default-parameters]]
+- [[Advanced Options|Builder#advanced-options]]
 
 # Annotations
 - [[@Application|@Application-Annotation]]
