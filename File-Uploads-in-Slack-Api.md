@@ -1,6 +1,10 @@
 # Notes
 
-The Slack API example was a good place to show off two things - file uploads and how to handle a Rapid API response that was a ```String``` containing actual JSON.
+The Slack API example was a good place to show off a few things 
+- file uploads
+- how to handle a Rapid API response that was a ```String``` containing actual JSON.
+- option parameters can simply be dropped from the service interface.
+- ```@Required``` is *optional* if you dont want to enforce any error checking at runtime.
 
 # Code
 ## Service interface
