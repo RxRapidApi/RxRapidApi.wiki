@@ -15,39 +15,39 @@ public interface ZillowApi {
     );
 
     Observable<Map<String, Object>> getSearchResults(
-            @Named("rentzestimate") String rentEstimate,
-            @Named("address") @UrlEncoded String address,
-            @Named("citystatezip") String cityStateZip
+            @Named("address") @Required @UrlEncoded String address,
+            @Named("citystatezip") @Required String cityStateZip,
+            @Named("rentzestimate") String rentEstimate
     );
 
     Observable<Map<String, Object>> getChart(
-            @Named("zpid") String propertyId,
-            @Named("unitType") String unitType,
+            @Named("zpid") @Required String propertyId,
+            @Named("unitType") @Required String unitType,
             @Named("width") String width,
             @Named("height") String height,
             @Named("chartDuration") String chartDuration
     );
 
     Observable<Map<String, Object>> getComps(
-            @Named("zpid") String propertyId,
-            @Named("count") String count,
+            @Named("zpid") @Required String propertyId,
+            @Named("count") @Required String count,
             @Named("rentzestimate") String rentEstimate
     );
 
     Observable<Map<String, Object>> getDeepComps(
-            @Named("zpid") String propertyId,
-            @Named("count") String count,
+            @Named("zpid") @Required String propertyId,
+            @Named("count") @Required String count,
             @Named("rentzestimate") String rentEstimate
     );
 
     Observable<Map<String, Object>> getDeepSearchResults(
             @Named("rentzestimate") String rentEstimate,
-            @Named("address") @UrlEncoded String address,
-            @Named("citystatezip") String cityStateZip
+            @Named("address") @Required @UrlEncoded String address,
+            @Named("citystatezip") @Required String cityStateZip
     );
 
     Observable<Map<String, Object>> getUpdatedPropertyDetails(
-            @Named("zpid") String propertyId
+            @Named("zpid") @Required String propertyId
     );
 
     Observable<Map<String, Object>> getRegionChildren(
@@ -63,7 +63,7 @@ public interface ZillowApi {
     );
 
     Observable<Map<String, Object>> getMonthlyPayments(
-            @Named("price") String price,
+            @Named("price") @Required String price,
             @Named("down") String down,
             @Named("dollarsdown") String dollarsDown,
             @Named("zip") String zip
