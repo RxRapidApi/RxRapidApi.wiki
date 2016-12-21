@@ -24,3 +24,5 @@
 - [[Pure Java - HackerNews]]
 - [[DefaultParameters - Zillow API|DefaultParameters-in-Zillow-API]]
 - [[File Uploads - Slack Api|File-Uploads-in-Slack-Api]]
+- [[Full Slack API|https://github.com/psh/RxRapidApi/blob/master/sample-java-app/src/main/java/com/gatebuzz/rapidapi/rx/example/slack/SlackApi.java]]
+- [[Full Zillow API|https://github.com/psh/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/ZillowApi.java]]
