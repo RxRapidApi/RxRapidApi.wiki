@@ -145,3 +145,9 @@ SomeApi serviceApi = new RxRapidApiBuilder()
     .build();
 ```
 *Note:* Values specified for a given method will override ones at the class level.
+
+## Advanced Options
+
+For those who want control at a low-level, the builder provides methods to override the JSON parsing (```gson()```) and the underlying network calls (```okHttpClient()```).
+
+If you are running a hosted instance of RapidApi, then the ```server()``` method will allow you to configure where RapidApi is deployed.
