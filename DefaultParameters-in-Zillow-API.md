@@ -1,7 +1,9 @@
 # Notes
 Every method of this interface needs the "Zillow Web Service ID" passed with the request.  This made it a great candidate for the new ```@DefaultParameters``` annotation.  The goal is to reduce duplication, so although it could go on every method (reducing noise in the client code) there is a better option: place it at the class level and the *interface* benefits from the removal of duplication too.
 
-This API also showcases that some parameters are also automatically URL encoded (see ```getSearchResults``` and ```getDeepSearchResults```).
+This API also showcases that some parameters 
+- are also automatically URL encoded (see ```getSearchResults``` and ```getDeepSearchResults```)
+- are required - passing a null value at runtime will result in an exception (see ```getSearchResults```)
 
 # API Interface
 ```java
