@@ -12,7 +12,7 @@ Calling a service is as easy as defining a Java interface with a few annotations
 public interface SpotifyApi {
 
     Single<Map<String, Object>> searchAlbums(
-            @Named("query") String query,
+            @Named("query") @Required String query,
             @Named("market") String market,
             @Named("limit") String limit,
             @Named("offset") String offset
