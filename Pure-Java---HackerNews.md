@@ -12,40 +12,41 @@ Service API interface
 ```java
 @ApiPackage("HackerNews")
 public interface HackerNewsApi {
-    Single<Map<String, Object>> getNewStories();
+    //region Lists of categorized item ids
+    Observable<List<Long>> getNewStories();
 
-    Single<Map<String, Object>> getBestStories();
+    Observable<List<Long>> getBestStories();
 
-    Single<Map<String, Object>> getAskStories();
+    Observable<List<Long>> getAskStories();
 
-    Single<Map<String, Object>> getShowStories();
+    Observable<List<Long>> getShowStories();
 
-    Single<Map<String, Object>> getJobStories();
+    Observable<List<Long>> getJobStories();
 
-    Single<Map<String, Object>> getUpdates();
+    Observable<List<Long>> getUpdates();
+    // endregion
 
-    Single<Map<String, Object>> getUser(@Named("username") String username);
+    Observable<Map<String, Object>> getUser(@Required @Named("username") String username);
 
-    Single<Map<String, Object>> getItem(@Named("itemId") Long item);
+    Observable<Map<String, Object>> getItem(@Required @Named("itemId") Long item);
 }
 ```
 Client code to call the service
 ```java
 hackerNewsApi.getNewStories()
-    .subscribeOn(Schedulers.newThread()  
-    .flatMap(map -> Observable.from((List<Double>) map.get("success")))
+    .subscribeOn(Schedulers.newThread())
+    .flatMap(Observable::from)
     .take(5)
-    .map(Double::longValue)
-    .flatMap(id -> hackerNewsApi.getItem(id))
-    .map(r -> new Story((Map<String, Object>) r.get("success")))
+    .flatMap(api::getItem)
+    .map(new SuccessMapper<Map<String, Object>>())
+    .toList()
     .observeOn(JavaFxScheduler.getInstance())
     .subscribe(System.out::println);
 ```
 
 # Notes
 - the ```subscribeOn``` triggers the call to be on a new background thread, the ```observeOn``` bounces us back to the JavaFX main thread ready to update the GUI.
-- the call to ```flatMap``` creates a new *Observable* from the list of ```Double``` objects returned.  The ```onNext``` method will be called for each one.
-- each of the ```Double``` objects are converted to ```Long```
+- the call to ```flatMap``` creates a new *Observable* from the list of ```Long``` objects returned.  The ```onNext``` method will be called for each one.
 - each of these ```Long``` ID values are passed to ```getItem()``` to actually load the item from the API.
-- finally we translate the returned ```Map``` from RapidAPI into our application's domain object
+- finally we translate the returned success ```Map``` from the RapidAPI compatible format to one we can use directly.
 
