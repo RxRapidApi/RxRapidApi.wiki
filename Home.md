@@ -1,4 +1,4 @@
-[RapidApi](https://www.rapidapi.com/) with a sprinkle of [RxJava](https://github.com/ReactiveX/RxJava) and just a touch of [Retrofit](https://github.com/square/retrofit) inspired syntax.
+[RxRapidApi](https://github.com/psh/RxRapidApi) is a [Rapid Api](https://www.rapidapi.com/) client sdk that provides a type-safe, [RxJava](https://github.com/ReactiveX/RxJava) powered interface to Rapid API services.
 
 ## Download
 
