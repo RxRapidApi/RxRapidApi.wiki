@@ -78,4 +78,4 @@ SpotifyApi api = new RxRapidApiBuilder()
 
 The search path for a value will move back up the hierarchy - a missing value at the builder will cause the *method* value to be used.  A missing value on the *method* will cause the *class* value to be used.
 
-The ```build()``` method will throw an **IllegalArgumentException** if a required annotation is missing.
+The ```build()``` method will throw an **IllegalArgumentException** if a required value is missing (ie, no annotation and nothing passed to the builder).
