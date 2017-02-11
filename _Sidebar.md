@@ -27,9 +27,9 @@
 - [[File Uploads - Slack Api|File-Uploads-in-Slack-Api]]
 
 # Examples - API interfaces
-- [[Full Hacker News API|https://github.com/psh/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/hackernews/HackerNewsApi.java]]
-- [[Full Slack API|https://github.com/psh/RxRapidApi/blob/master/sample-java-app/src/main/java/com/gatebuzz/rapidapi/rx/example/slack/SlackApi.java]]
-- [[Full Zillow API|https://github.com/psh/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/zillow/ZillowApi.java]]
-- [[Full Nasa API|https://github.com/psh/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/nasa/NasaApi.java]]
-- [[Full Spotify API|https://github.com/psh/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/spotify/SpotifyApi.java]]
-- [[Type-safe Spotify Search|https://github.com/psh/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/spotify/search/SpotifySearchApi.java]]
+- [[Full Hacker News API|https://github.com/RxRapidApi/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/hackernews/HackerNewsApi.java]]
+- [[Full Slack API|https://github.com/RxRapidApi/RxRapidApi/blob/master/sample-java-app/src/main/java/com/gatebuzz/rapidapi/rx/example/slack/SlackApi.java]]
+- [[Full Zillow API|https://github.com/RxRapidApi/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/zillow/ZillowApi.java]]
+- [[Full Nasa API|https://github.com/RxRapidApi/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/nasa/NasaApi.java]]
+- [[Full Spotify API|https://github.com/RxRapidApi/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/spotify/SpotifyApi.java]]
+- [[Type-safe Spotify Search|https://github.com/RxRapidApi/RxRapidApi/blob/master/sample-android-app/app/src/main/java/com/gatebuzz/rapidapi/rx/example/spotify/search/SpotifySearchApi.java]]
