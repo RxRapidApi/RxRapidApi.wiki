@@ -48,4 +48,18 @@ The default parameter names are collected for each method
 - ```someMethod()``` - four defaults: key1, key2, key3 and key4
 - ```someOtherMethod()``` - three defaults: key1, key2 and key5
 
-All five need to be provided when constructing the service interface.
+All five need to be provided when constructing the service interface
+
+```java
+MultipleDefaultNames api = new RxRapidApiBuilder()
+    .application(PROJECT, RAPID_API_KEY)
+    .defaultValue("key1", "123-456-789")
+    .defaultValue("key2", "a_value")
+    .defaultValues(new HashMap<String, String>() {{
+        put("key3", "banana");
+        put("key4", "mango");
+    }})
+    .defaultValue("someOtherMethod", "key5", "secret_value")
+    .endpoint(MultipleDefaultNames.class)
+    .build();
+```
