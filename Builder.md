@@ -4,7 +4,7 @@ The simplest way to obtain a service API interface is to use the static ```from(
 SpotifyApi serviceApi = RxRapidApiBuilder.from(SpotifyApi.class);
 ```
 
-Looking deeper into the convenience method, under the surface it is calling other methods for you:
+Looking deeper into the convenience method, under the surface it is calling other methods for you.  The static ```from()``` method is the same as writing:
 
 ```java
 SpotifyApi serviceApi = new RxRapidApiBuilder().endpoint(SpotifyApi.class).build();
