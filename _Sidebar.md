@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Getting Started]]
+- [[Sample Code]]
 
 # Builder
 - [[Application|Builder#appliaction]]
