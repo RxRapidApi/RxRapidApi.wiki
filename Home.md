@@ -4,14 +4,14 @@
 
 RxRapidApi is available on *jcenter* via Gradle
 ```
-compile 'com.gatebuzz:rxrapidapi:0.7.5'
+compile 'com.gatebuzz:rxrapidapi:1.0.0'
 ```
 or maven
 ```xml
 <dependency>
   <groupId>com.gatebuzz</groupId>
   <artifactId>rxrapidapi</artifactId>
-  <version>0.7.5</version>
+  <version>1.0.0</version>
   <type>pom</type>
 </dependency>
 ```
